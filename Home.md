@@ -1,1 +1,1 @@
-Welcome to the angular-classy wiki! **BY: MOHAMMED ISRAIL**
+Welcome to the angular-classy wiki!
